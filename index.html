@@ -1,0 +1,99 @@
+Sure! Here’s a **simple, nice-looking website** in **one HTML file** that includes both **HTML and CSS**, plus a **JavaScript alert** that appears when the site loads.
+
+You can copy this code into a file named `index.html` and open it in your browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Åsmund's Cool Website</title>
+  <style>
+    /* === Reset & Fonts === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    header {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      max-width: 600px;
+    }
+
+    button {
+      background: white;
+      color: #764ba2;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s ease;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #764ba2;
+      color: white;
+      box-shadow: 0 0 15px rgba(255,255,255,0.3);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body onload="showAlert()">
+  <header>🌸 Jeg elsker katter! 🌸</header>
+  <p>This is a simple and beautiful single-file website made with pure HTML, CSS, and a little bit of JavaScript.</p>
+  <button onclick="alert('You clicked the button!')">Click Me!</button>
+
+  <footer>© Åsmunds Cool Website</footer>
+
+  <script>
+    function showAlert() {
+      alert("Welcome to my cool website!");
+    }
+  </script>
+</body>
+</html>
+```
+
+### Features:
+
+✅ All-in-one file (HTML + CSS + JS)
+✅ Gradient background and smooth animations
+✅ Friendly welcome alert when the page loads
+✅ Interactive button with hover effect and alert
+
+Would you like me to make it themed (e.g., **anime**, **tech**, **minimal**, **gaming**, etc.)? I can style it accordingly.
